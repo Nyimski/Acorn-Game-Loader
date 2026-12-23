@@ -1,27 +1,54 @@
-## Acorn Game Loader v1.5.0: now with the Acorn Atom
+## v1.5.0 - 2026-12-23
 
-AGL now loads the **Acorn Atom** as well as the **Electron**, **BBC Model B** and **BBC Master**, each as its own system with its own games, pictures, manuals, info and settings.
+The first release since v1.2.1: it includes everything from the 1.3 and 1.4 versions, which weren't released on GitHub.
 
-### Acorn Atom
-- Plays Atom tapes in the Atom's own format, from .atm files, Atom .uef files and AtoMMC-style files with no extension
-- **Fast load**: Cylon Attack takes about 4 minutes normally and well under 30 seconds on Ultra. Ultra, Turbo, Fast or Off, with a per-game setting in Edit Mode
-- Titles in several parts load all in one go; BASIC games start without errors
-- Reads the **Atom Software Archive** (by David Banks) straight from its own menu: over 1,100 titles by name, with publisher, genre, memory needs and exactly what to type
-- **RAM** column and filter, and a **Runs on a 12K Atom** view
+### Added
+- **Acorn Atom** as a fourth system, with its own folders and settings
+  - Atom tapes made in the Atom's own format (300 baud), from .atm files, Atom .uef files and the extension-less ATM files used by AtoMMC collections
+  - Shows the exact command to type for each game (`LOAD"NAME"` for BASIC, `*RUN"NAME"` for machine code)
+  - **Atom Fast Load**: a small loader at normal speed, then the game at Fast, Turbo or Ultra speed, starting by itself; BASIC games start with TOP set; titles in several parts load all in one go
+  - Ultra is the default speed, and each game can have its own (Edit Mode: the **Load:** box or the right-click **Fast Load** menu)
+  - Reads the **Atom Software Archive** from its own menu, wherever it sits in the games folder: titles, publishers, genres, memory and ROM needs, and the commands for titles in parts
+  - Tape stops by itself between parts at normal speed, and says what to type next
+  - **RAM** column and filter, a **Runs on a 12K Atom** view, and RAM in Edit Details and the right-click menu
+  - **Invert Signal**, on by default for the Atom
+- **BBC Model B** and **BBC Master** as separate systems alongside the **Electron**, each with its own Games, Images, Manuals, Info and Settings folders, chosen from the **System** menu
+- **Download Game Info and Pictures** from the Complete BBC Micro Games Archive (bbcmicro.co.uk) and Wikipedia, in the background, only filling in what's missing; also for just the selected games
+- **Info** folder and editable info box, with Year, Publisher and Genre columns
+- **Edit Details** window, **Genres** (including your own), **Favourites** and the view list
+- **Manual viewer** for PDF, text, web pages and pictures, with several manuals per game
+- **Import Games From Folder** and **Import Manuals From Folder** (Edit Mode)
+- **Move Info From Manuals Folder** for info files from earlier versions
+- Pictures can be dragged straight from a web page
+- Multi-select with Shift-click and Ctrl-click
+- **Tape progress bar** with percentage and time left while playing
+- Blocks and load time shown before you press Play
+- **Sine Wave Output** (Electron and BBC) and **Short Leader (Test)** in the System menu, kept per system
+- New built-in Help covering every feature, including connecting each machine and an Acorn keys reference
+- About box lists all four machines and credits the Atom Software Archive
 
-### Also new since v1.2.1
-- Separate Electron, Model B and Master systems
-- Download Game Info and Pictures (Complete BBC Micro Games Archive and Wikipedia), Info folder, Edit Details, Genres, Favourites and views
-- Manual viewer for PDF, text, web pages and pictures
-- Import Games / Manuals From Folder, multi-select, drag pictures from web pages
-- Tape progress bar with time left, Sine Wave Output and Short Leader
-- New built-in Help
+### Changed
+- Delete now sends the game and its picture, info and manuals to the Recycle Bin together; Rename and Move carry them with the game
+- Tape counter reads "Block x of y" and counts from 1
+- Game info lives in the Info folder; the Manuals folder is for manuals only
+- Settings are per system; on first start, existing games from v1.2 are assigned to the machine you choose and the old settings file is kept as `settings_v1.2.txt`
 
-See [CHANGELOG.md](CHANGELOG.md) for everything.
+### Removed
+- Instructions.txt (replaced by the built-in Help)
 
-### Download
-- **Acorn Game Loader v1.5.0.zip** below: extract anywhere and run `Acorn Game Loader.exe` (Windows 10/11 64-bit, .NET 8.0 Desktop Runtime)
-- Games packs, Assets, the Atom Software Archive and Atom Pictures: [nyimski.net Downloads](https://nyimski.net/Downloads.html)
-- Or try it in your browser with [AGL Online](https://nyimski.net/AGL_Online.html)
+## 🔧 Technical Notes
+- Save system works with standard audio cables
+- Optimized for **44.1kHz mono WAV files**
+- Tape signal: square or sine wave for the Electron and BBC, sine wave for the Atom
+- Atom tapes are made in the Atom's own format (300 baud); the fast loader times the signal itself, so it works either way up
+- File naming convention:
+  - Game: GameName.uef (Electron/BBC), GameName.atm or GameName.uef (Atom)
+  - Screenshot: GameName.jpg/png/gif
+  - Info: GameName.txt (in the Info folder)
+  - Manual: GameName.pdf/txt/htm/jpg/png (in the Manuals folder)
+- Atom Software Archive titles use the name shown in the list, e.g. `Cylon Attack.png`
 
-Upgrading from v1.2? On first start AGL asks which machine your existing games are for and keeps using those folders.
+## 📦 Download
+- **Acorn Game Loader v1.5.0.zip** below: extract anywhere and run `Acorn Game Loader.exe` (Windows 10/11 64-bit, Python embedded)
+- Game packs, the Atom Software Archive and the Electron, Model B + Master and Atom Assets: [nyimski.net Downloads](https://nyimski.net/Downloads.html)
+- Upgrading from v1.2? On first start AGL asks which machine your existing games are for and keeps using those folders.

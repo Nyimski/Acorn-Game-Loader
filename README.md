@@ -85,8 +85,9 @@ A comprehensive GUI application for loading Acorn Atom, Acorn Electron, BBC Mode
 3. Run `Acorn Game Loader.exe`
 4. Choose your system from the **System** menu and add your games
 5. Optional, from [nyimski.net](https://nyimski.net/Downloads.html):
-   - the **Electron Games Pack**, **BBC Micro Games Pack** and **Assets** (pictures, manuals and game info)
-   - the **Atom Software Archive** (by David Banks): unzip it anywhere inside the `Atom\Games` folder.
+   - the **Electron Games Pack** and **BBC Micro Games Pack**, and the **Electron**, **Model B + Master** and **Atom Assets** (screenshots and game info, to unzip into each machine's folder)
+   - the **Atom Software Archive** (by David Banks): unzip it anywhere inside the `Atom\Games` folder
+   - **Atom Pictures**: copy them into the `Atom\Images` folder
 
 ## Connecting Your Acorn
 The Atom, Electron, BBC Model B and BBC Master all have a round 7-pin DIN cassette socket, so one ordinary Acorn cassette lead does for all four. Plug the 3.5 mm jack into the PC's headphone or line output, not Bluetooth.
