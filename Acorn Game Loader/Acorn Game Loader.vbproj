@@ -16,13 +16,11 @@
     <None Remove="LICENSE.txt" />
     <None Remove="savegame.py" />
     <None Remove="uefplay.py" />
+    <None Remove="acornassets.py" />
   </ItemGroup>
 
   <ItemGroup>
     <Content Include="Icon.ico" />
-    <Content Include="Instructions.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
     <Content Include="LICENSE.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -30,6 +28,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="uefplay.py">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="acornassets.py">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>

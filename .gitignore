@@ -1,4 +1,3 @@
-cat > .gitignore << 'EOF'
 # Visual Studio
 .vs/
 obj/
@@ -6,13 +5,9 @@ bin/
 *.user
 *.suo
 *.userosscache
+*.rsuser
+*.pubxml
 *.pdb
-*.exe
-*.dll
-
-# Python
-__pycache__/
-*.pyc
 
 # Build results
 [Dd]ebug/
@@ -20,8 +15,21 @@ __pycache__/
 x64/
 x86/
 [Bb]uild/
+publish/
 
-# User-specific files
-*.rsuser
-*.pubxml
-EOF
+# Python
+__pycache__/
+*.pyc
+
+# Backups made while editing
+*.orig.vb
+*.orig.py
+*.bak
+
+# Your own games, pictures, info and settings, if the app is ever run from the project folder
+/Acorn Game Loader/Atom/
+/Acorn Game Loader/Electron/
+/Acorn Game Loader/ModelB/
+/Acorn Game Loader/Master/
+/Acorn Game Loader/Saves/
+/Acorn Game Loader/agl.txt
